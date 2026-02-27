@@ -5,15 +5,22 @@ a
 
 h1
 {
+	text-transform: uppercase;
 	text-align: center;
 	font-size: 200%;
 	margin: 0px 0px 10px;
 	font-style: italic;
+	color: red
+}
+h2{
+	text-transform: uppercase;
+	color: red;
 }
 
 p
 {
 	text-align:justify;
+	color: #00008B;
 }
 
 p:first-letter
@@ -58,6 +65,7 @@ p:first-letter
 	color: blue;
 	font-weight: bold;
 	box-shadow: 10px 0px 10px black;
+	list-style: url(list.png)
 }
 
 li
@@ -65,4 +73,15 @@ li
 	padding: 3px;
 	margin: 3px;
 	font-style: italic;
+}
+body{
+	background-color: #FFD700;
+	
+}
+
+#f_vonal{
+	width: 800px;
+	height: 6px;
+	color: green;
+	background-color: green;
 }
